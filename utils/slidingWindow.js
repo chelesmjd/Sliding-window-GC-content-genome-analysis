@@ -4,9 +4,6 @@ function buildGCPrefix(sequence) {
   const prefix = new Array(sequence.length + 1).fill(0);
 
   for (let i = 0; i < sequence.length; i++) {
-    if (start % 100000 === 0) {
-    console.log("Checking start position:", start);
-    }
     const base = sequence[i].toUpperCase();
     prefix[i + 1] = prefix[i] + (base === "G" || base === "C" ? 1 : 0);
   }
